@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy 23rd Birthday — My Favorite Human</title>
+<meta name="description" content="A digital scrapbook celebrating our friendship — happy 23rd birthday." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@400..700&family=Parisienne&family=Sacramento&family=Caveat:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Quicksand:wght@400..700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ================= CURSOR GLOW / FOLLOWER ================= -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ================= INTRO OVERLAY ================= -->
+<section class="intro-overlay" id="introOverlay">
+  <div class="intro-sky" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <button class="music-toggle-intro" id="introMusicBtn" title="Toggle music" aria-label="Toggle background music">
+    <span class="icon-note">&#9835;</span>
+  </button>
+
+  <div class="intro-content">
+    <p class="intro-eyebrow">a little something for you</p>
+    <h1 class="handwrite-reveal" id="introTitle">Happy 23rd Birthday</h1>
+    <p class="intro-sub">My Favorite Human</p>
+    <p class="intro-sub-2">— To the girl who makes every year better —</p>
+
+    <button class="gift-button" id="openGiftBtn">
+      <span>Open Your Gift</span>
+      <span class="gift-glow" aria-hidden="true"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ================= ENVELOPE / ENTRANCE CINEMATIC ================= -->
+<section class="entrance-cinematic" id="entranceCinematic" aria-hidden="true">
+  <div class="envelope" id="envelope">
+    <div class="envelope-back"></div>
+    <div class="letter-inside">
+      <p class="letter-line">To the one who turned 23 today...</p>
+    </div>
+    <div class="envelope-flap"></div>
+    <div class="envelope-front"></div>
+    <div class="wax-seal">B</div>
+  </div>
+  <div class="ribbon-wrap" id="ribbonWrap">
+    <div class="ribbon-v"></div>
+    <div class="ribbon-h"></div>
+    <div class="ribbon-bow">&#127961;</div>
+  </div>
+  <div class="confetti-burst" id="confettiBurst"></div>
+</section>
+
+<!-- ================= FLOATING NAVIGATION ================= -->
+<nav class="floating-nav" id="floatingNav" aria-label="Section navigation">
+  <a href="#home" class="nav-dot" data-tip="Home"><span>&#127968;</span></a>
+  <a href="#timeline" class="nav-dot" data-tip="Timeline"><span>&#8987;</span></a>
+  <a href="#letters" class="nav-dot" data-tip="Letters"><span>&#128235;</span></a>
+  <a href="#reasons" class="nav-dot" data-tip="Reasons"><span>&#127775;</span></a>
+  <a href="#final-wish" class="nav-dot" data-tip="Final Wish"><span>&#127775;</span></a>
+  <button class="nav-dot nav-music" id="navMusicBtn" data-tip="Music"><span>&#127925;</span></button>
+</nav>
+
+<!-- ================= MINI MUSIC PLAYER ================= -->
+<div class="music-player" id="musicPlayer">
+  <audio id="bgAudio" loop preload="none">
+    <!-- Add your custom mp3 to assets/music/ and update src below -->
+    <source src="assets/music/song.mp3" type="audio/mpeg">
+  </audio>
+  <button class="player-toggle" id="playerToggle" aria-label="Play or pause music">
+    <span class="play-icon">&#9658;</span>
+    <span class="pause-icon" hidden>&#10074;&#10074;</span>
+  </button>
+  <div class="player-info">
+    <p class="player-song-title" id="playerSongTitle">Our Song — Add title</p>
+    <div class="player-bars"><span></span><span></span><span></span><span></span></div>
+  </div>
+  <input type="range" class="player-volume" id="playerVolume" min="0" max="1" step="0.01" value="0.4" aria-label="Volume">
+</div>
+
+<!-- ================= MAIN EXPERIENCE ================= -->
+<main id="mainExperience">
+
+  <!-- progress / scroll indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ SECTION 1 — HERO ============ -->
+  <section class="section hero-section" id="home">
+    <div class="paper-texture" aria-hidden="true"></div>
+    <div class="tape tape-top-left" aria-hidden="true"></div>
+    <div class="tape tape-top-right" aria-hidden="true"></div>
+
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="sticker sticker-heart">&#128151;</span>
+        <p class="eyebrow-script">twenty-three &amp; radiant</p>
+        <h2 class="hero-heading">Happy Birthday<br>to my favorite human</h2>
+        <p class="hero-body">
+          Today we celebrate you — every laugh, every late night talk, every ordinary
+          Tuesday that somehow became a core memory. This little scrapbook holds all
+          of it: our journey, our jokes, and everything I wish for you as you step
+          into 23.
+        </p>
+        <a href="#timeline" class="ghost-button">Begin the story &#8595;</a>
+      </div>
+
+      <div class="hero-media">
+        <div class="polaroid big-polaroid tilt-card">
+          <div class="placeholder-img" data-shape="portrait" data-label="Add Your Memory Here"></div>
+          <p class="polaroid-caption">us, always</p>
+        </div>
+        <span class="sticker sticker-star floaty">&#10038;</span>
+        <span class="sticker sticker-flower floaty-slow">&#127800;</span>
+        <span class="sticker sticker-doodle">xoxo</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span></span>
+      <p>scroll</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 — OUR JOURNEY (TIMELINE) ============ -->
+  <section class="section" id="timeline">
+    <div class="section-heading">
+      <p class="section-kicker">chapter one</p>
+      <h2 class="section-title script-title">Our Journey</h2>
+      <p class="section-desc">From how it started to everywhere we've been.</p>
+    </div>
+    <div class="timeline-track" id="timelineTrack"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- ============ SECTION — MEMORY CARDS ============ -->
+  <section class="section" id="memory-cards">
+    <div class="section-heading">
+      <p class="section-kicker">chapter two</p>
+      <h2 class="section-title script-title">Memory Cards</h2>
+      <p class="section-desc">Flip each card for the little story behind it.</p>
+    </div>
+    <div class="memory-cards-grid" id="memoryCardsGrid"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- ============ SECTION — REASONS YOU'RE AMAZING ============ -->
+  <section class="section" id="reasons">
+    <div class="section-heading">
+      <p class="section-kicker">chapter three</p>
+      <h2 class="section-title script-title">23 Reasons You're Amazing</h2>
+      <p class="section-desc">One for every year of you.</p>
+    </div>
+    <div class="reasons-grid" id="reasonsGrid"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- ============ SECTION — LETTERS ============ -->
+  <section class="section" id="letters">
+    <div class="section-heading">
+      <p class="section-kicker">chapter four</p>
+      <h2 class="section-title script-title">Letters For You</h2>
+      <p class="section-desc">Click an envelope to open it.</p>
+    </div>
+    <div class="letters-grid" id="lettersGrid"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- letter modal -->
+  <div class="letter-modal" id="letterModal">
+    <div class="letter-modal-paper">
+      <button class="letter-modal-close" id="letterModalClose" aria-label="Close letter">&times;</button>
+      <p class="letter-modal-heading" id="letterModalHeading"></p>
+      <p class="letter-modal-body typewriter" id="letterModalBody"></p>
+      <p class="letter-modal-sign" id="letterModalSign"></p>
+    </div>
+  </div>
+
+  <!-- ============ SECTION — BUCKET LIST ============ -->
+  <section class="section" id="bucket-list">
+    <div class="section-heading">
+      <p class="section-kicker">chapter five</p>
+      <h2 class="section-title script-title">Our Bucket List</h2>
+      <p class="section-desc">Adventures still waiting for us. Check them off as we go.</p>
+    </div>
+    <div class="bucket-list-card">
+      <ul class="bucket-list" id="bucketList"><!-- rendered by JS --></ul>
+      <p class="bucket-progress" id="bucketProgress">0 of 0 adventures checked off</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION — POLAROID WALL ============ -->
+  <section class="section" id="polaroid-wall">
+    <div class="section-heading">
+      <p class="section-kicker">chapter six</p>
+      <h2 class="section-title script-title">Polaroid Wall</h2>
+      <p class="section-desc">Hung with love (and a little tape).</p>
+    </div>
+    <div class="clothesline" aria-hidden="true"></div>
+    <div class="polaroid-wall" id="polaroidWall"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- ============ SECTION — INTERACTIVE NOTES ============ -->
+  <section class="section notes-section" id="interactive-notes">
+    <div class="section-heading">
+      <p class="section-kicker">chapter seven</p>
+      <h2 class="section-title script-title">Tap a Heart</h2>
+      <p class="section-desc">Every one holds a little appreciation for you.</p>
+    </div>
+    <div class="hearts-field" id="heartsField"><!-- rendered by JS --></div>
+  </section>
+
+  <div class="note-popup" id="notePopup">
+    <p id="notePopupText"></p>
+  </div>
+
+  <!-- ============ SECTION — PLAYLIST ============ -->
+  <section class="section" id="playlist">
+    <div class="section-heading">
+      <p class="section-kicker">chapter eight</p>
+      <h2 class="section-title script-title">Our Playlist</h2>
+      <p class="section-desc">The soundtrack to us.</p>
+    </div>
+    <div class="playlist-grid" id="playlistGrid"><!-- rendered by JS --></div>
+  </section>
+
+  <!-- ============ SECTION 20 — FINAL LETTER ============ -->
+  <section class="section final-letter-section" id="final-letter">
+    <div class="final-letter-paper">
+      <p class="final-letter-kicker">one last thing</p>
+      <h2 class="final-letter-heading">Dear You,</h2>
+      <p class="final-letter-body" id="finalLetterBody"></p>
+      <p class="final-letter-signoff">Happy Birthday &#10084;<br>Love always,<br><span class="script-sign">Your Best Friend</span></p>
+    </div>
+  </section>
+
+  <!-- ============ FINAL WISH / ENDING ANIMATION ============ -->
+  <section class="section final-wish-section" id="final-wish">
+    <div class="sunset-sky" aria-hidden="true"></div>
+    <div class="fireflies" id="fireflies" aria-hidden="true"></div>
+    <div class="final-wish-content">
+      <h2 class="final-wish-heading">Make a Wish</h2>
+      <div class="cake-scene" id="cakeScene">
+        <div class="cake">
+          <div class="candle" data-lit="true"><span class="flame"></span></div>
+          <div class="candle" data-lit="true"><span class="flame"></span></div>
+          <div class="candle" data-lit="true"><span class="flame"></span></div>
+          <div class="cake-layer layer-top"></div>
+          <div class="cake-layer layer-mid"></div>
+          <div class="cake-layer layer-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+      <button class="wish-button" id="wishButton">Make a Wish</button>
+      <p class="wish-final-line" id="wishFinalLine">Here's to another beautiful year.</p>
+    </div>
+    <div class="ending-burst" id="endingBurst" aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>made with &#10084; for your 23rd &middot; open forever, just for you</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
